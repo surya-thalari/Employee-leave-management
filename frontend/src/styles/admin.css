@@ -1,0 +1,112 @@
+.admin-form-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1.75rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+  margin-bottom: 1.5rem;
+  border-top: 3px solid #1976d2;
+  max-width: 680px;
+}
+
+.admin-form-card h3 {
+  margin: 0 0 1.25rem;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #1a1a2e;
+}
+
+.admin-form-card .form-group {
+  margin-bottom: 1.1rem;
+}
+
+.admin-form-card .form-group label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #444;
+  margin-bottom: 0.4rem;
+}
+
+.admin-form-card .form-group input,
+.admin-form-card .form-group select,
+.admin-form-card .form-group textarea {
+  width: 100%;
+  padding: 0.65rem 0.875rem;
+  border: 1.5px solid #ddd;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  color: #333;
+  font-family: inherit;
+  box-sizing: border-box;
+  transition: border-color 0.2s;
+}
+
+.admin-form-card .form-group input:focus,
+.admin-form-card .form-group select:focus,
+.admin-form-card .form-group textarea:focus {
+  outline: none;
+  border-color: #1976d2;
+}
+
+.checkbox-group label {
+  display: flex !important;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  font-size: 0.9rem !important;
+  margin-top: 1.5rem;
+}
+
+.checkbox-group input[type="checkbox"] {
+  width: 16px !important;
+  height: 16px;
+  padding: 0 !important;
+}
+
+.role-badge {
+  display: inline-block;
+  padding: 0.2rem 0.6rem;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  background: #e3f2fd;
+  color: #1976d2;
+}
+
+.filter-bar-multi {
+  flex-wrap: wrap;
+}
+
+.filter-bar-multi .filter-group {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.filter-bar-multi .filter-group label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #555;
+  white-space: nowrap;
+}
+
+.filter-bar-multi .filter-group select {
+  padding: 0.45rem 0.75rem;
+  border: 1.5px solid #ddd;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  color: #333;
+}
+
+.filter-bar-multi .filter-group select:focus {
+  outline: none;
+  border-color: #1976d2;
+}
+
+/* Inline edit in table */
+.data-table td select {
+  padding: 0.3rem 0.5rem;
+  border: 1.5px solid #ddd;
+  border-radius: 6px;
+  font-size: 0.85rem;
+}
